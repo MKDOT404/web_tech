@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Экстра кофейня</title>
+
+    <!-- Подключение Google-шрифта Jost (код взят с fonts.google.com) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Наш файл стилей: подключаем ПОСЛЕ шрифта -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== ШАПКА: название + меню ===== -->
+    <header>
+      <h1>Экстра кофейня</h1>
+      <nav>
+        <a href="#">О нас</a>
+        <a href="#">Меню</a>
+        <a href="#">Заказы</a>
+        <!-- якорная ссылка: ведёт к элементу с id="contacts" (футер) -->
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </header>
+
+    <!-- ===== ОСНОВНОЕ СОДЕРЖИМОЕ ===== -->
+    <main>
+      <!-- Раздел 1: о кофейне -->
+      <section>
+        <h2>О нас</h2>
+        <img src="images/cofee.jpg" alt="Чашка кофе на столе" />
+        <p>«Экстра кофейня» — маленькая кофейня у метро. Варим кофе с 6 утра.</p>
+      </section>
+
+      <!-- Раздел 2: преимущества (маркированный список с точками) -->
+      <section>
+        <h2>Почему мы</h2>
+        <ul>
+          <li>Свежая обжарка каждую неделю</li>
+          <li>Можно прийти со своей кружкой</li>
+          <li>Бесплатный Wi-Fi каждому покупателю</li>
+        </ul>
+      </section>
+
+      <!-- Раздел 3: таблица хитов продаж -->
+      <section>
+        <h2>Хиты продаж</h2>
+        <table>
+          <!-- thead — строка заголовков, th — жирные ячейки -->
+          <thead>
+            <tr>
+              <th></th>
+              <th>Напиток</th>
+              <th>Объём</th>
+              <th>Цена</th>
+            </tr>
+          </thead>
+          <!-- tbody — сами данные, td — обычные ячейки -->
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Капучино</td>
+              <td>300 мл</td>
+              <td>220₽</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Раф</td>
+              <td>350 мл</td>
+              <td>280₽</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Латте</td>
+              <td>350 мл</td>
+              <td>240₽</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Американо</td>
+              <td>250 мл</td>
+              <td>160₽</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>Флэт уайт</td>
+              <td>200 мл</td>
+              <td>230₽</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <!-- ===== ФУТЕР: контакты. id="contacts" — цель якорной ссылки ===== -->
+    <footer id="contacts">
+      <p>Звоните: <a href="tel:+79991234567">+7 999 123-45-67</a></p>
+      <p>Адрес: улица Таркова, двор-колодец</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Меню — Экстра кофейня</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- общие стили сайта + стили только этой страницы + стили для печати -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="menu.css" />
+    <link rel="stylesheet" href="print.css" media="print" />
+  </head>
+  <body>
+    <header>
+      <h1>Экстра кофейня</h1>
+      <nav>
+        <a href="index.html">О нас</a>
+        <a href="menu.html" class="active">Меню</a>
+        <a href="feedback.html">Обратная связь</a>
+        <a href="login.html">Вход</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ===== Раздел 1: кофе ===== -->
+      <section>
+        <h2>Выберите кофе</h2>
+        <div class="dishes">
+          <div class="dish">
+            <img src="images/menu/cappuccino.jpg" alt="Капучино" />
+            <p class="price">220₽</p>
+            <p class="name">Капучино</p>
+            <p class="weight">300 мл</p>
+            <button type="button">Добавить</button>
+          </div>
+          <div class="dish">
+            <img src="images/menu/latte.jpg" alt="Латте" />
+            <p class="price">240₽</p>
+            <p class="name">Латте</p>
+            <p class="weight">350 мл</p>
+            <button type="button">Добавить</button>
+          </div>
+          <div class="dish">
+            <img src="images/menu/raf.jpg" alt="Раф с солёной карамелью" />
+            <p class="price">290₽</p>
+            <p class="name">Раф с солёной карамелью и корицей</p>
+            <p class="weight">350 мл</p>
+            <button type="button">Добавить</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Раздел 2: десерты ===== -->
+      <section>
+        <h2>Выберите десерт</h2>
+        <div class="dishes">
+          <div class="dish">
+            <img src="images/menu/cheesecake.jpg" alt="Чизкейк" />
+            <p class="price">260₽</p>
+            <p class="name">Чизкейк Нью-Йорк</p>
+            <p class="weight">150 г</p>
+            <button type="button">Добавить</button>
+          </div>
+          <div class="dish">
+            <img src="images/menu/croissant.jpg" alt="Круассан" />
+            <p class="price">190₽</p>
+            <p class="name">Круассан с миндалём</p>
+            <p class="weight">90 г</p>
+            <button type="button">Добавить</button>
+          </div>
+          <div class="dish">
+            <img src="images/menu/tiramisu.jpg" alt="Тирамису" />
+            <p class="price">290₽</p>
+            <p class="name">Тирамису</p>
+            <p class="weight">140 г</p>
+            <button type="button">Добавить</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Раздел 3: другие напитки ===== -->
+      <section>
+        <h2>Выберите напиток</h2>
+        <div class="dishes">
+          <div class="dish">
+            <img src="images/menu/tea.jpg" alt="Чёрный чай" />
+            <p class="price">150₽</p>
+            <p class="name">Чёрный чай</p>
+            <p class="weight">400 мл</p>
+            <button type="button">Добавить</button>
+          </div>
+          <div class="dish">
+            <img src="images/menu/lemonade.jpg" alt="Лимонад" />
+            <p class="price">230₽</p>
+            <p class="name">Лимонад клубника-базилик</p>
+            <p class="weight">400 мл</p>
+            <button type="button">Добавить</button>
+          </div>
+          <div class="dish">
+            <img src="images/menu/cocoa.jpg" alt="Какао" />
+            <p class="price">210₽</p>
+            <p class="name">Какао</p>
+            <p class="weight">300 мл</p>
+            <button type="button">Добавить</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contacts">
+      <p>Звоните: <a href="tel:+79991234567">+7 999 123-45-67</a></p>
+      <p>Адрес: улица Таркова, двор-колодец</p>
+    </footer>
+  </body>
+</html>

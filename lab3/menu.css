@@ -1,0 +1,84 @@
+/* ===== Стили только для страницы «Меню» ===== */
+
+/* блок со всеми блюдами — сетка Grid из 3 колонок */
+.dishes {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr; /* 3 колонки по 1fr (равные доли) */
+  gap: 10px;
+}
+
+/* карточка блюда — Flex, элементы друг под другом */
+.dish {
+  display: flex;
+  flex-direction: column;
+  padding: 30px 40px;
+  border: 2px solid transparent; /* прозрачная рамка, чтобы при hover карточка не «прыгала» */
+  border-radius: 35px;
+  cursor: pointer;
+  filter: drop-shadow(17px 19px 24px rgba(0, 0, 0, 0.13));
+  background-color: white;
+}
+
+/* при наведении на карточку — рамка tomato */
+.dish:hover {
+  border: 2px solid tomato;
+}
+
+/* контекстный селектор: кнопка ВНУТРИ карточки, на которую навели */
+.dish:hover button {
+  background-color: tomato;
+  color: white;
+}
+
+.dish img {
+  width: 100%;
+  border-radius: 35px;
+}
+
+.dish p {
+  margin: 5px 0;
+}
+
+.price {
+  font-size: 28px;
+}
+
+.name {
+  font-size: 24px;
+}
+
+/* margin-top: auto прижимает вес и кнопку к низу карточки,
+   поэтому они на одном уровне, даже если название в 2 строки */
+.dish .weight {
+  margin-top: auto;
+  color: gray;
+}
+
+.dish button {
+  margin-top: 10px;
+  padding: 10px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: black;
+  background-color: #f1eee9;
+}
+
+/* ===== Адаптивность ===== */
+
+/* планшет: ширина экрана 800px и меньше */
+@media (max-width: 800px) {
+  .dishes {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* телефон: 600px и меньше */
+@media (max-width: 600px) {
+  section h2 {
+    text-align: center;
+  }
+
+  .dishes {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,31 @@
+/* ===== Стили для печати (подключены с media="print") ===== */
+
+/* при печати скрываем то, что на бумаге бесполезно */
+nav,
+button,
+form {
+  display: none;
+}
+
+/* чёрный текст на белом — читается и экономит краску */
+body {
+  color: black;
+  background: white;
+}
+
+/* футер без чёрного фона */
+footer {
+  color: black;
+  background-color: white;
+  border-top: 1px solid black;
+}
+
+footer a {
+  color: black;
+}
+
+/* карточки меню без теней */
+.dish {
+  filter: none;
+  border: 1px solid #ccc;
+}
